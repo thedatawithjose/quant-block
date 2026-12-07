@@ -62,4 +62,4 @@ python3 test_gate.py                           # gate self-tests
 
 ## History
 
-This repo started as a full research workspace (agent rule documents, experiment logs, certification runs). It was trimmed to the two working tools above. The original workspace is kept under the tag [`workspace-snapshot-2026-11-25`](https://github.com/thedatawithjose/quant-block/tree/workspace-snapshot-2026-11-25).
+This repo started as a full research workspace (agent rule documents, experiment logs, certification runs). It was trimmed to the two working tools above. The original workspace is kept in the branch [`archive/workspace-snapshot-2026-11-25`](https://github.com/thedatawithjose/quant-block/tree/archive/workspace-snapshot-2026-11-25).
